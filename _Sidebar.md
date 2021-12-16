@@ -1,0 +1,1 @@
+A tool for cutting, filtering and joining video clips, supports webm, mp4 and high quality gif outputs.
