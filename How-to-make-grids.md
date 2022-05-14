@@ -1,3 +1,5 @@
+This is a guide on how to align and display multiple videos side by side in a single output video, you may want to read the guide on simple clipping first: [Simple Clipping Guide](https://github.com/dfaker/WebmGenerator/wiki/Simple-Clipping-Guide)
+
 To make a simple 3 column combined grid, first select 3 subclips from your source videos, they should be about the same length.
 ![Screenshot 2022-05-14 053723](https://user-images.githubusercontent.com/35278260/168410986-b4debd0e-5cea-4abc-82dc-80848cc165ee.jpg)
 
