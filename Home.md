@@ -6,3 +6,4 @@ Welcome to the WebmGenerator wiki!
 
 [Examples of possible outputs](https://github.com/dfaker/WebmGenerator/wiki/Output-Examples)
 
+[Format of custom encoder specification files](https://github.com/dfaker/WebmGenerator/wiki/Custom-Encoder-Specifications)
