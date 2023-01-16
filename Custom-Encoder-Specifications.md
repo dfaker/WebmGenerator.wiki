@@ -64,3 +64,35 @@ All of these can also be used as merge values inside the commands when wrapped i
 ]
 ...
 ```
+
+The json files may also exponse values and picklists to the user on the merge tab's 'Advanced Encode Options' button, for picklists:
+
+```json
+...
+{"selection":{	
+    "name":"quality",
+    "label":"Deadline / Quality",
+    "default":"good",    
+    "options":[
+        {"name":"Good","cmds":["-quality", "good"]},
+        {"name":"Best","cmds":["-quality", "best"]},
+        {"name":"Realtime","cmds":["-quality", "realtime"]}
+    ]
+}},
+...
+```
+
+Would expose 3 options in a picklist on the merge advanced options modal, with the label `Deadline / Quality` outputting a different quality flag for whichever was selected, whereas for values:
+
+```json
+...
+{"selection":{	
+    "name":"lag-in-frames",
+    "label":"VP9 lag-in-frames",
+    "default":"25",
+    "type":"int",
+    "cmds":["-lag-in-frames", "{value}"]
+}},
+```
+
+Exposes a property called 'VP9 lag-in-frames' and will set either the default value of 25 or any user provided value to be the parameter for the `-lag-in-frames` parameter.
