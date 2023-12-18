@@ -16,6 +16,8 @@ This adds a new subclip to the timeline by default it is 30 seconds long, or wha
 ![simple-demo-3](https://user-images.githubusercontent.com/35278260/167259040-154c32ae-fec8-438c-a94f-0b58f7927bfb.jpg)
 
 
+
+
 For more precise control of the start and end times you can use the mousewheel to zoom in on the timeline and drag the start and end marker rectangles on either side of the subclip.
 
 ![simple-demo-4](https://user-images.githubusercontent.com/35278260/167259042-8f5b6735-04bd-4820-bcd6-88fd5aa13ccb.jpg)
